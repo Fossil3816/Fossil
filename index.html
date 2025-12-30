@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AuraSound - 禅意白噪音</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              canvas: '#FAFAF9',      // Warm Beige Background
+              surface: '#FFFFFF',     // Pure White Card Surface
+              primary: '#86EFAC',     // Healing Matcha Green
+              'primary-text': '#334155', // Slate 700 (Legacy alias)
+              'secondary-text': '#94A3B8', // Slate 400 (Legacy alias)
+              'text-main': '#334155',    // New spec: 柔和深灰
+              'text-sub': '#94A3B8',     // New spec: 浅灰
+              accent: '#E9D5FF',      // Soft Purple
+            },
+            boxShadow: {
+              soft: '0 8px 30px rgba(0,0,0,0.04)', // Updated: Floating effect
+              glow: '0 0 15px rgba(134, 239, 172, 0.5)',   // Button glow
+            },
+            borderRadius: {
+              card: '24px',  // 3xl equivalent
+              btn: '999px',  // Full pill shape
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+              'slide-up': 'slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'zen-wave': 'zen-wave 1.8s ease-in-out infinite',
+              'breathe': 'breathe 8s infinite ease-in-out', 
+              'wave-flow': 'move-forever 25s cubic-bezier(.55,.5,.45,.5) infinite',
+              'pulse-subtle': 'pulseSubtle 2s infinite ease-in-out', // 引导用脉冲
+              'float-slow': 'floatSlow 3s infinite ease-in-out',   // 气泡用浮动
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'zen-wave': {
+                '0%, 100%': { height: '6px', opacity: '0.5' },
+                '50%': { height: '24px', opacity: '1' },
+              },
+              breathe: { 
+                '0%, 100%': { transform: 'scale(1)', opacity: '0.8' },
+                '50%': { transform: 'scale(1.5)', opacity: '0.4' },
+              },
+              'move-forever': {
+                '0%': { transform: 'translate3d(-90px,0,0)' },
+                '100%': { transform: 'translate3d(85px,0,0)' }
+              },
+              pulseSubtle: {
+                '0%, 100%': { transform: 'scale(1)', boxShadow: '0 0 0 0 rgba(134, 239, 172, 0.4)' },
+                '50%': { transform: 'scale(1.08)', boxShadow: '0 0 0 15px rgba(134, 239, 172, 0)' }
+              },
+              floatSlow: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-6px)' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #FAFAF9;
+        color: #334155;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

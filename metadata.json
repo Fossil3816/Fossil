@@ -1,0 +1,7 @@
+{
+  "name": "AuraSound",
+  "description": "一个禅意风格的白噪音应用，拥有自定义设计系统、舒缓的背景音效以及 AI 驱动的冥想引导。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
